@@ -1,0 +1,19 @@
+{
+  "code": "ru-RU",
+  "name": "Русский",
+  "order": 10,
+  "fallback": "en",
+  "fonts": {
+    "Nima": "fonts/Pangolin-Regular.ttf",
+    "Ldfcomicsanshairline-5PmL": "fonts/Neucha.ttf",
+    "DMSerifDisplay": "fonts/PlayfairDisplay-VF.ttf",
+    "DMSerifDisplay-Italic": "fonts/PlayfairDisplay-Italic-VF.ttf",
+    "Montserrat-Medium": "fonts/Montserrat-Medium.ttf",
+    "Montserrat-Italic": "fonts/Montserrat-Italic.ttf",
+    "Montserrat-MediumItalic": "fonts/Montserrat-MediumItalic.ttf",
+    "Montserrat-BoldItalic": "fonts/Montserrat-BoldItalic.ttf",
+    "*": "fonts/Montserrat-Medium.ttf"
+  },
+  "autoShrinkMinScale": 0.8,
+  "autoShrinkMinScaleAuto": 0.75
+}

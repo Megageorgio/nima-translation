@@ -1,0 +1,11 @@
+# Game assemblies the plugin compiles against (file names without .dll), see scripts/update-refs.ps1.
+Assembly-CSharp
+Ink-Libraries
+Newtonsoft.Json
+Sirenix.Serialization
+Unity.Addressables
+Unity.Localization
+Unity.ResourceManager
+Unity.TextMeshPro
+UnityEngine.UI
+netstandard

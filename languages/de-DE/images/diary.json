@@ -1,0 +1,22 @@
+{
+  "left": "Ich glaub, ich bin ein schlechter Mensch... Falls du ein Bulle bist und das liest, bitte wegschauen. Also, ich wünsch mir schon soooooooo lange neue Brocs, weiß aber auch, dass wir das Geld dafür grad echt nicht haben (oder halt eigentlich nie). Also hab ich eventuell in Pearls Tasche gegriffen und ihr Portemonnaie genommen, als sie wegsah. Ich fühl mich echt richtig mies, aber Pearl sagt immer, ich wär wie eine Enkelin für sie und sie würde alles für mich tun. ALLES... alsooo vielleicht gar nicht so schlimm?",
+  "right": "Heute war wieder so ein öder, langweiliger Tag... War in der Schule, kam heim, hab Essen gemacht und geputzt. Ich weiß, ich sollte mich langsam dran gewöhnt haben, aber es ist einfach unfair. Alles, was Mama macht, ist verdammt nochmal arbeiten. Ich glaub, sie hat den Keller diese Woche nicht mal verlassen. Ich check ja, dass ihre Arbeit wichtig ist, aber ich wünschte, sie würde mich wenigstens mal anschauen. Sie merkt glaub ich nicht mal, dass das Haus sauber ist oder Essen vor ihr steht. Sie sieht nur ihre dummen alten Steine. Ich wette, sie würd nicht mal merken, wenn ich verschwinde! Egal, ich nehm jetzt diese Pillen, die Pearl mir gegeben hat. Klar weiß Mama nichts davon, aber jedes Mal, wenn ich’s ansprechen will, sagt sie, wir reden später... tja, hab ich halt mit Pearl geredet.",
+  "captions": {
+    "brocs": "coole Brocs!",
+    "thx": "thx",
+    "sorry": "(Übrigens tut's mir echt leid, Pearl..)",
+    "teardrop": "meine Träne"
+  },
+  "strikethrough": [
+    "echt richtig mies",
+    "verdammt nochmal"
+  ],
+  "warning": [
+    "TRAU",
+    "DER",
+    "FRAU",
+    "NICHT",
+    "TÖTE",
+    "SIE"
+  ]
+}

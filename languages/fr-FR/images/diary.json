@@ -1,0 +1,22 @@
+{
+  "left": "Je crois que je suis une mauvaise personne... Si t'es un flic et que tu lis ça, tourne la page stp. Bref, ça fait teeeeeeellement longtemps que je veux des nouvelles Brocs, mais je sais qu'on a pas l'argent pour ça en ce moment (ni jamais, en vrai). Du coup, j'ai peut-être fouillé dans le sac de Pearl et pris son portefeuille quand elle regardait pas. Je m'en veux vraiment beaucoup, mais Pearl dit toujours que je suis comme sa petite-fille et qu'elle ferait tout pour moi. TOUT... dooooonc c'est peut-être pas si grave ?",
+  "right": "Aujourd'hui, c'était encore une journée plate et ennuyeuse... Je suis allée en cours, rentrée, j'ai fait à manger et le ménage. Je devrais avoir l'habitude depuis le temps, mais je trouve ça toujours injuste. Maman ne fait que bosser, putain. Je crois même pas l'avoir vue sortir du sous-sol cette semaine. Je sais que son boulot est important, mais j'aimerais qu'elle me regarde au moins. Elle remarque même pas que la maison est propre ou qu'elle a une assiette devant elle. Tout ce qu'elle voit, c'est ses vieux cailloux débiles. Je parie qu'elle remarquerait même pas si je disparaissais ! Bref, j'ai testé les cachets que Pearl m'a donnés. Bien sûr, maman est pas au courant, mais chaque fois que j'essaie de lui en parler, elle me dit qu'on verra plus tard... alors ouais, j'en ai parlé à Pearl.",
+  "captions": {
+    "brocs": "stylées les brocs !",
+    "thx": "mrc",
+    "sorry": "(D'ailleurs je suis trop désolée Pearl..)",
+    "teardrop": "ma larme"
+  },
+  "strikethrough": [
+    "vraiment beaucoup",
+    "putain"
+  ],
+  "warning": [
+    "NE FAIS",
+    "PAS",
+    "CONFIANCE",
+    "À LA",
+    "FEMME",
+    "TUE-LA"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "_comment": "Diary spread texts (two pages). Keys are translated per language into languages/<code>/images/diary.json.",
+  "left": "I think I might be a bad person... If you're a cop and you're reading this please look away. Ok so, I've been wanting new Brocs for sooooooooo long but I also know that we don't really have the money for that right now (or like ever really) So I might've reached into Pearl's purse and grabbed her wallet when she wasn't looking. I feel really really bad but Pearl always says that I'm like a grand-daughter to her and that she would do anything for me. ANYTHING... soooo maybe it's not that bad?",
+  "right": "Today was just another plain and boring day... I went to school, came home, made dinner and cleaned the house. I know that I should be used to this by now but it still feels unfair. All mom does is fucking work. I don't even think I've seen her leave the basement this week. I get that her work is important but I just wish that she would at least look at me. I don't even think she notices that the house is clean or when there's food in front of her. All she notices is her dumb old rocks. I bet she wouldn't even notice if I went missing! Anyways, I've been trying these pills that Pearl gave me. Of course mom doesn't know about it, but everytime I try to bring it up to her she tells me we'll talk later... so yeah, I talked to Pearl instead.",
+  "captions": {
+    "brocs": "nice brocs!",
+    "thx": "thx",
+    "sorry": "(BTW I'm so sorry Pearl..)",
+    "teardrop": "my teardrop"
+  },
+  "strikethrough": ["really really bad", "fucking"],
+  "warning": ["DO NOT", "TRUST", "THE", "WOMAN", "KILL", "HER"]
+}

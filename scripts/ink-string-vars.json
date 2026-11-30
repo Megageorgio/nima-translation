@@ -1,0 +1,170 @@
+[
+ {
+  "var": "nimaThinkingText",
+  "knot": "METEMPSYCHOSISMemory",
+  "raw": "<size=75%>Why are we in the basement?",
+  "text": "Why are we in the basement?"
+ },
+ {
+  "var": "nimaThinkingText",
+  "knot": "METEMPSYCHOSISMemory",
+  "raw": "<i><size=75%>(What are you doing... What is that squirming on my cheek!?)",
+  "text": "(What are you doing... What is that squirming on my cheek!?)"
+ },
+ {
+  "var": "nimaThinkingText",
+  "knot": "METEMPSYCHOSISMemory",
+  "raw": "<i>(Mom... NO! please, I'm still alive!)",
+  "text": "(Mom... NO! please, I'm still alive!)"
+ },
+ {
+  "var": "nimaThinkingText",
+  "knot": "METEMPSYCHOSISMemory",
+  "raw": "<size=75%>(Mom...)",
+  "text": "(Mom...)"
+ },
+ {
+  "var": "scrambledText",
+  "knot": "boilerGates.SelfLoathBurn",
+  "raw": "<br><br><shake> Please don't",
+  "text": "Please don't"
+ },
+ {
+  "var": "scrambledText",
+  "knot": "boilerGates.SelfLoathBurn",
+  "raw": "<br><br><shake>Tick tick, hum of the earth, wish I could sleep, wish I could die",
+  "text": "Tick tick, hum of the earth, wish I could sleep, wish I could die"
+ },
+ {
+  "var": "scrambledText",
+  "knot": "boilerGates.SelfLoathBurn",
+  "raw": "<br><br><shake>Skin melts and bubbles and chars and burns.",
+  "text": "Skin melts and bubbles and chars and burns."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "DyingWhiskers.Heart",
+  "raw": "<br><br>Whiskers trusted you.",
+  "text": "Whiskers trusted you."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "Act5Innocent",
+  "raw": "<br><br>You look deeply into your flesh.",
+  "text": "You look deeply into your flesh."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "Act5Innocent",
+  "raw": "<br><br>Knives cut through your skin, she pries the flesh open with a pair of tongs.",
+  "text": "Knives cut through your skin, she pries the flesh open with a pair of tongs."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "Act5Innocent",
+  "raw": "<br><br>It runs from your fins up the to the back of your head.",
+  "text": "It runs from your fins up the to the back of your head."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "Act5Innocent",
+  "raw": "<br><br>I want you to eat yourself, Nima.",
+  "text": "I want you to eat yourself, Nima."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "Act5Innocent.LoyaltyChildResponsibility, Act5Innocent.RepressionManipulation",
+  "raw": "<br><br>You crush your skull with your front teeth.",
+  "text": "You crush your skull with your front teeth."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "Act5Innocent.LoyaltyChildResponsibility, Act5Innocent.RepressionManipulation",
+  "raw": "<br><br>You feel your blood pool around the edges of your tongue.",
+  "text": "You feel your blood pool around the edges of your tongue."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "Act5Innocent.LoyaltyChildResponsibility, Act5Innocent.RepressionManipulation",
+  "raw": "<br><br>You pop the rest of the body into your mouth.",
+  "text": "You pop the rest of the body into your mouth."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "Act5Innocent.Disgust",
+  "raw": "<br><br>You would like to taste.",
+  "text": "You would like to taste."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "Act5Innocent.Death",
+  "raw": "<br><br>You remember how your blood weeps from your eye socket.",
+  "text": "You remember how your blood weeps from your eye socket."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "Act5Innocent.Death",
+  "raw": "<br><br>It pools on the table as she excavates your frontal lobe.",
+  "text": "It pools on the table as she excavates your frontal lobe."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "Act5Innocent.Death",
+  "raw": "<br><br>Looking... looking.",
+  "text": "Looking... looking."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "Act5Innocent.WaterSwimmingFreedomFish",
+  "raw": "<br><br>It would be nice to sink to the bottom of the ocean.",
+  "text": "It would be nice to sink to the bottom of the ocean."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "Act5Innocent.WaterSwimmingFreedomFish",
+  "raw": "<br><br>Let go of all these memories.",
+  "text": "Let go of all these memories."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "Act5Innocent.WaterSwimmingFreedomFish",
+  "raw": "<br><br>Be nothing again.",
+  "text": "Be nothing again."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "Act5Innocent.CampingOutsideReliefBurgessShaleEnvy",
+  "raw": "<br><br>You can smell its fear.",
+  "text": "You can smell its fear."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "Act5Innocent.CampingOutsideReliefBurgessShaleEnvy",
+  "raw": "<br><br>Soon, it will be your new home.",
+  "text": "Soon, it will be your new home."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "CarnageEnding",
+  "raw": "<br><br>You recreate your memory in her mind.",
+  "text": "You recreate your memory in her mind."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "CarnageEnding",
+  "raw": "<br><br>You thrash inside the brain.",
+  "text": "You thrash inside the brain."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "CarnageEnding",
+  "raw": "<br><br>You want to escape.",
+  "text": "You want to escape."
+ },
+ {
+  "var": "scrambledText",
+  "knot": "CarnageEnding",
+  "raw": "<br><br>She will kill you.",
+  "text": "She will kill you."
+ }
+]

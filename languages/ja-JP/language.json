@@ -1,0 +1,12 @@
+{
+  "code": "ja-JP",
+  "name": "日本語",
+  "fallback": "en",
+  "fonts": {
+    "*": "fonts/NotoSansJP-Regular.otf"
+  },
+  "fontProbe": "これは日本語のテキストです",
+  "script": "[぀-ヿ一-鿿]",
+  "autoShrinkMinScale": 0.8,
+  "autoShrinkMinScaleAuto": 0.75
+}

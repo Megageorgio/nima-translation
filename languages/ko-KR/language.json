@@ -1,0 +1,12 @@
+{
+  "code": "ko-KR",
+  "name": "한국어",
+  "fallback": "en",
+  "fonts": {
+    "*": "fonts/NotoSansKR-Regular.otf"
+  },
+  "fontProbe": "이것은 한국어 텍스트입니다",
+  "script": "[가-힣]",
+  "autoShrinkMinScale": 0.8,
+  "autoShrinkMinScaleAuto": 0.75
+}

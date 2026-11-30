@@ -1,0 +1,16 @@
+# downloads + build output (scripts/build.ps1)
+.cache/
+dist/
+bin/
+obj/
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+# runtime logs if someone copies them in
+*.log
+# scratch files
+.scratch/
+__pycache__/ 

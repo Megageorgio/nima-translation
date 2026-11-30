@@ -1,0 +1,12 @@
+{
+  "code": "zh-CN",
+  "name": "简体中文",
+  "fallback": "en",
+  "fonts": {
+    "*": "fonts/NotoSansSC-Regular.otf"
+  },
+  "fontProbe": "这是简体中文的文本说话们么",
+  "script": "[一-鿿]",
+  "autoShrinkMinScale": 0.8,
+  "autoShrinkMinScaleAuto": 0.75
+}

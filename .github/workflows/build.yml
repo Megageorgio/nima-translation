@@ -1,0 +1,68 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write   # create the GitHub Release on tags
+
+jobs:
+  build:
+    runs-on: windows-latest
+    env:
+      DOTNET_NOLOGO: "1"
+      DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # BepInEx zip and Inno Setup (both pinned by SHA256 in scripts/build.ps1) + NuGet packages
+      - uses: actions/cache@v4
+        with:
+          path: |
+            .cache/*.zip
+            .cache/*.exe
+            ~/.nuget/packages
+          key: deps-${{ hashFiles('scripts/build.ps1', 'src/**/*.csproj') }}
+
+      - name: Check language packs
+        run: python -X utf8 scripts/check-languages.py
+
+      - name: Check Ink string variables
+        run: python -X utf8 scripts/check-ink-vars.py
+
+      - name: Build plugin, zip and installer
+        shell: powershell
+        run: ./scripts/build.ps1
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NimaTranslation
+          path: |
+            dist/*.zip
+            dist/*.exe
+          if-no-files-found: error
+
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/*.zip
+            dist/*.exe
+          generate_release_notes: true
+          body: |
+            **Install:** download `NimaTranslation-Setup-*.exe` and run it. It finds the game through Steam on its own.
+            Without the installer: unpack `NimaTranslation-*.zip` and run `install.cmd` (or copy the files into the game folder by hand, see README.txt inside).
+            Pick the language in the game: Settings → Display → Language.
