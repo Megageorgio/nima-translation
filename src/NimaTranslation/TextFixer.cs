@@ -353,8 +353,9 @@ namespace NimaTranslation
         }
 
         /// <summary>One word without spaces (a button label like "건너뛰기" or "PASSER"): it must not be broken across lines.</summary>
+        /// .NET \s does not match U+200B, the zero-width space that Thai text has between words in place of spaces.
         private static bool SingleWord(TMP_Text t) =>
-            t.enableWordWrapping && !Regex.IsMatch(Tags.Replace(t.text ?? "", "").Trim(), "\\s");
+            t.enableWordWrapping && !Regex.IsMatch(Tags.Replace(t.text ?? "", "").Trim(), "[\\s\\u200B]");
 
         /// <summary>How much the text does not fit at the given size (dx, dy).</summary>
         private static Vector2 MeasureAt(TMP_Text t, Rect r, float size)

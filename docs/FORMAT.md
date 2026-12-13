@@ -42,6 +42,7 @@ In the repository `fonts/` is not stored per language: `scripts/build.ps1` copie
 | `fonts` | Game font name → font file used as a fallback for glyphs the game font lacks. Matching is a case-insensitive substring match ignoring punctuation (`DMSerifDisplay-Italic` → `DMSerifDisplay`); the longest key wins. `*` is used for every other font and is also added to the global TMP fallback list. The game fonts stay primary, so Latin text looks as before. For CJK a single `*` entry is enough. |
 | `fontProbe` | Characters a font must contain. Only game fonts that do not cover this string get the pack font attached. |
 | `script` | Regex for the language's script. Used to detect untranslated text: on-screen text without any of these characters counts as English. `null` for Latin-script languages (then only exact English matches count). |
+| `quotes` | Optional. Two characters, the opening and closing marks put around a quoted reply in the choice log. Default `«»`; `th-TH` uses `“”`. |
 | `autoShrinkMinScale` | How much text that does not fit its RectTransform may be shrunk (0.8 = down to 80 %). |
 | `autoShrinkMinScaleAuto` | Optional second step for texts where the game already uses auto-size: `fontSizeMin` goes to min × `autoShrinkMinScale`, then min × this value. Default 0.75. Original sizes come back when the language changes. |
 

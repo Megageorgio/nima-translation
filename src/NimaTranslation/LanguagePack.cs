@@ -24,6 +24,9 @@ namespace NimaTranslation
         /// <summary>Regex of the language's own script (language.json "script"); null = Latin-script language (no script check).</summary>
         public string Script = "[\u0400-\u04FF]";
 
+        /// <summary>Opening and closing marks around a quoted reply in the choice log (language.json "quotes").</summary>
+        public string Quotes = "\u00AB\u00BB";
+
         /// <summary>original game font name (or "*") -> absolute ttf path</summary>
         public readonly Dictionary<string, string> Fonts = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
 
@@ -90,6 +93,11 @@ namespace NimaTranslation
                     pack.Script = meta["script"].Type == JTokenType.Null || string.IsNullOrEmpty((string)meta["script"]) ? null : (string)meta["script"];
                 if (meta["autoShrinkMinScaleAuto"] != null)
                     pack.AutoShrinkMinScaleAuto = (float)meta["autoShrinkMinScaleAuto"];
+                var quotes = (string)meta["quotes"];
+                if (quotes != null && quotes.Length == 2)
+                    pack.Quotes = quotes;
+                else if (quotes != null)
+                    warn(pack.Code + ": language.json \"quotes\" must be 2 characters, keeping " + pack.Quotes);
                 if (meta["order"] != null && meta["order"].Type == JTokenType.Integer)
                     pack.Order = (int)meta["order"];
                 if (meta["fonts"] is JObject fonts)

@@ -41,13 +41,13 @@ namespace NimaTranslation
             if (m.Success && pack.InkText.TryGetValue(k.Substring(m.Length), out tr) && !string.IsNullOrEmpty(tr)) return true;
             // the line has an #id in the Ink table but reached us without the tag (lastText on Continue, log of a save)
             if (TextFixer.TryInk(k, pack, out tr) && !string.IsNullOrEmpty(tr)) return true;
-            // a quoted reply ("Mom?" in quotes, as the choice log shows it) -> translate the inner text, Russian quotes
+            // a quoted reply ("Mom?" in quotes, as the choice log shows it) -> translate the inner text, the pack's own quote marks
             if (k.Length > 2 && (k[0] == '"' || k[0] == '\u201C') && (k[k.Length - 1] == '"' || k[k.Length - 1] == '\u201D'))
             {
                 var inner = k.Substring(1, k.Length - 2).Trim();
                 if (inner.Length > 0 && TryTranslate(pack, inner, out var innerTr) && !string.IsNullOrEmpty(innerTr))
                 {
-                    tr = "\u00AB" + innerTr.Trim() + "\u00BB";
+                    tr = pack.Quotes[0] + innerTr.Trim() + pack.Quotes[1];
                     return true;
                 }
             }

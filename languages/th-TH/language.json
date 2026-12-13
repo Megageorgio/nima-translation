@@ -1,0 +1,17 @@
+{
+  "code": "th-TH",
+  "name": "ไทย",
+  "fallback": "en",
+  "fonts": {
+    "Nima": "fonts/Sriracha-Regular.ttf",
+    "Ldfcomicsanshairline-5PmL": "fonts/Mali-Light.ttf",
+    "DMSerifDisplay": "fonts/Chonburi-Regular.ttf",
+    "MontserratBold": "fonts/Prompt-SemiBold.ttf",
+    "*": "fonts/Prompt-Regular.ttf"
+  },
+  "fontProbe": "นี่คือข้อความภาษาไทย",
+  "script": "[\\u0E00-\\u0E7F]",
+  "quotes": "“”",
+  "autoShrinkMinScale": 0.8,
+  "autoShrinkMinScaleAuto": 0.75
+}
